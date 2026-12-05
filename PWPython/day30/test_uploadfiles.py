@@ -7,7 +7,7 @@ def test_upload_singlefile(page:Page):
 
     #uploading single file
 
-    page.locator("#singleFileInput").set_input_files("uploads\Test1.txt")
+    page.locator("#singleFileInput").set_input_files("../../uploads\Test1.txt")
     page.locator("button:has-text('Upload Single File')").click()
 
     #validation

@@ -14,7 +14,7 @@ def test_download_file(page:Page):
     # page.on("download",handle_download)
 
     # Appraoch 2: lambda
-    page.on("download",lambda download: download.save_as("downloads/testfile.txt"))
+    page.on("download",lambda download: download.save_as("PWPython/downloads/testfile.txt"))
 
     page.locator("#txtDownloadLink").click()  # this will download the file
 
